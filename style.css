@@ -203,3 +203,156 @@ body {
     flex-direction: column;
     gap: 32px;
 }
+
+@media (max-width: 767px) {
+    .hero {
+        min-height: 649px;
+        padding-top: 147px;
+        background-image:
+            url("img/hero-decoration-mobile.svg"),
+            url("img/star-2.svg"),
+            url("img/star-3.svg"),
+            url("img/star-4.svg"),
+            url("img/star-5.svg");
+        background-position:
+            right top,
+            38px 97px,
+            92px 64px,
+            304px 580px,
+            273px 557px;
+        background-size:
+            160px 155px,
+            35px 35px,
+            21px 21px,
+            39px 41px,
+            18px 18px;
+    }
+
+    .hero__title {
+        max-width: 262px;
+        font-size: 40px;
+        line-height: 49px;
+        text-align: center;
+        margin: 0 auto 24px;
+    }
+
+    .hero__description {
+        max-width: 296px;
+        font-size: 16px;
+        line-height: 20px;
+        text-align: center;
+        margin: 0 auto 36px;
+    }
+
+    .hero__button {
+        display: flex;
+        width: 285px;
+        height: 55px;
+        font-size: 16px;
+        margin: 0 auto;
+        line-height: 142%;
+    }
+
+    .marquee {
+        height: 51.34px;
+    }
+
+    .marquee__track {
+        font-size: 16px;
+        line-height: 110%;
+        letter-spacing: 0.04em;
+        gap: 27.4px;
+        padding-right: 27.4px;
+    }
+
+    .about {
+    display: none;
+}
+.games {
+    background-color: #202027;
+    padding: 48px 16px 10px;
+}
+
+.games__title {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 49px;
+    color: #FFFFFF;
+}
+
+.games__cards {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-top: 48px;
+}
+
+.games__card {
+    width: 100%;
+    background-color: #FFFFFF;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 11.44px 38.34px -6.87px rgba(0, 0, 0, 0.13);
+}
+
+.games__image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 30px;
+}
+
+.games__content {
+    padding: 29px 29px 32px;
+}
+
+.games__card-title {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 39px;
+    color: #202027;
+    margin-bottom: 16px;
+}
+
+.games__description {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #000000;
+    margin-bottom: 32px;
+}
+
+.games__button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 55px;
+    border: 1px solid #202027;
+    border-radius: 60px;
+    background-color: #202027;
+    color: #FFFFFF;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 142%;
+    cursor: pointer;
+}
+
+.footer {
+    height: 100px;
+    background-color: #BCEC30;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer__text {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 20px;
+    text-align: center;
+    color: #000000;
+}
+
+}
